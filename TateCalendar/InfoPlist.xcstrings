@@ -1,0 +1,111 @@
+{
+ "sourceLanguage": "ja",
+ "strings": {
+  "CFBundleDisplayName": {
+   "extractionState": "manual",
+   "localizations": {
+    "ja": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "たて予定帳"
+     }
+    },
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Tate Planner"
+     }
+    },
+    "zh-Hans": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "竖排手帐"
+     }
+    },
+    "zh-Hant": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "直式手帳"
+     }
+    },
+    "ko": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "세로 일정"
+     }
+    }
+   }
+  },
+  "NSCameraUsageDescription": {
+   "extractionState": "manual",
+   "localizations": {
+    "ja": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "学校の行事予定表を撮って予定を読み取るために使います。写真は端末の外に送りません。"
+     }
+    },
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Used to photograph school schedules and read the events. Photos never leave your device."
+     }
+    },
+    "zh-Hans": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "用于拍摄学校行事表并读取安排，照片不会离开手机。"
+     }
+    },
+    "zh-Hant": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "用於拍攝學校行事曆並讀取行程，照片不會離開手機。"
+     }
+    },
+    "ko": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "학교 일정표를 촬영해 일정을 읽는 데 사용합니다. 사진은 기기 밖으로 보내지 않습니다."
+     }
+    }
+   }
+  },
+  "NSCalendarsFullAccessUsageDescription": {
+   "extractionState": "manual",
+   "localizations": {
+    "ja": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "今まで使っていたカレンダーの予定を取り込むために使います。内容は端末の外に送りません。"
+     }
+    },
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Used to import events from your existing calendar. Nothing leaves your device."
+     }
+    },
+    "zh-Hans": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "用于导入你原有日历里的安排，内容不会离开手机。"
+     }
+    },
+    "zh-Hant": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "用於匯入你原有行事曆的行程，內容不會離開手機。"
+     }
+    },
+    "ko": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "기존 캘린더의 일정을 가져오는 데 사용합니다. 내용은 기기 밖으로 보내지 않습니다."
+     }
+    }
+   }
+  }
+ },
+ "version": "1.0"
+}
